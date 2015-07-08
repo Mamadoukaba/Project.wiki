@@ -27,9 +27,9 @@ two classes which are the timer class, and the text of popup class.
 
 
 # MVP Milestone
-Week 1 - Write codes for the timer
-Week 2 - Write codes for the text editing popup
-Week 3 - Set the popup with UIAlert
-Week 4 - Designing of the app
-Week 5 - Polish
-Week 6 - Shipping
+### Week 1 - Write codes for the timer
+### Week 2 - Write codes for the text editing popup
+### Week 3 - Set the popup with UIAlert
+### Week 4 - Designing of the app
+### Week 5 - Polish
+### Week 6 - Shipping
