@@ -9,8 +9,31 @@ The experience should be really helpful because it will be able to show you real
 
 # Technical
 ## External Services
+APIs from news website and all other relevant information websites
+UIAlert from Swift
 
 ## Screens
+The main screen which will ask you about what trains you take, and when do you leave to go take your trains.
+
 ## View/View Controllers/Classes
+It will have one main view controller. A train class, and a time class.
+
 ## Data Models
+                                         {Train}
+
+
+
+                                         {Time}
+
 # MVP Milestone
+Week 1 - write codes for train class
+
+Week 2 - write codes for time class
+
+Week 3 - write codes for UIAlert Popup
+
+Week 4 - Design
+
+Week 5 - Polish
+
+Week 6 - Ship App
