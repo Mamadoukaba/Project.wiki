@@ -1,4 +1,4 @@
-# Opjective
+# Objective
 # Audience
 # Experience
 # Technical
