@@ -20,9 +20,10 @@ It will have one main view controller. A train class, and a time class.
 
 ## Data Models
                                          {Train}
-
-
-
+                                            |
+                                            |
+                                            |
+                                            V
                                          {Time}
 
 # MVP Milestone
