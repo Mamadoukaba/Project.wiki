@@ -16,6 +16,8 @@ Facebook Login
 
 ## View/View Controllers/Classes
 Four view controllers for each of the screen that I stated above which are:
+  
+
   The Friend Search Screen/ View Controller
   
   The Activity Description Screen/View Controller
@@ -23,8 +25,6 @@ Four view controllers for each of the screen that I stated above which are:
   The Places List Screen/ View Controller
   
   The Details of a place Screen/ View Controller
-
-two classes which are the timer class, and the text of popup class.
 
 ## Data Models
 People
