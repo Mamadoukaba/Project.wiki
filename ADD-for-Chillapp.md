@@ -13,6 +13,7 @@ Facebook Login
 2. After clicking a friend/multiple friends name, the second screen will ask you to describe using one word what you and your friends want to do.
 3. After stating that, the third screen will generate different places with pictures using the Foursquare API so you can choose.
 4. After clicking/choosing which place you prefer, the fourth screen will be the information about that place that we generated from the Foursquare API.
+
 ## View/View Controllers/Classes
 Four view controllers for each of the screen that I stated above which are:
   The Friend Search Screen/ View Controller
