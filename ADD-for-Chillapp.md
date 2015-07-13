@@ -27,10 +27,15 @@ Four view controllers for each of the screen that I stated above which are:
   The Details of a place Screen/ View Controller
 
 ## Data Models
+
 People
+
 Places
+
 Location
+
 Foursquare Data
+
 Facebook Data
 
 # MVP Milestone
